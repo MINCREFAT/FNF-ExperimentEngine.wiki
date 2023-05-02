@@ -1,0 +1,1 @@
+I put the link bc im not making the whole same wiki from psych engine github
