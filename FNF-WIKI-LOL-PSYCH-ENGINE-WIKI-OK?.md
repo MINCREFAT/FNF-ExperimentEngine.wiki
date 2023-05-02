@@ -1,0 +1,1 @@
+[Go here](https://github.com/ShadowMario/FNF-PsychEngine/wiki)
